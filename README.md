@@ -387,6 +387,7 @@ Contributions to this list are welcome. Before submitting your suggestions, plea
 - [Seedance 2.0](https://seed.bytedance.com/en/seedance2_0) - An image-to-video and text-to-video model developed by Niobotics ByteDance.
 - [MaxVideoAI](https://maxvideoai.com/examples) - A workspace for generating and comparing videos across multiple AI video models.
 - [HyperFrames](https://hyperframes.heygen.com/) - A framework for AI agents to render videos by writing HTML, CSS, and JavaScript. [#opensource](https://github.com/heygen-com/hyperframes)
+- [Giky API](https://gikyapi.com/) - Unified pay-as-you-go API, hosted MCP server, and CLI for 54+ AI video, image, music, and 3D models (Seedance 2.5, Kling 4.0, Sora 2, Veo 3.1, Wan 3.0, Nano Banana 3, Suno).
 
 ### Avatars
 
